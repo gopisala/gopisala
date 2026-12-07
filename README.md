@@ -60,6 +60,23 @@ Explore my Data Analytics projects and practical work:
 👉 [View My GitHub Repositories](https://github.com/gopisala?tab=repositories)
 
 
+## 🚀 Featured Data Analytics Projects
+
+### 1. Data Analytics Practice
+Python, Pandas, SQL and Power BI practice programs.
+
+[View Project](https://github.com/gopisala/Data-Analytics-Practice)
+
+### 2. Python, Pandas, SQL & Power BI Projects
+Individual projects using data analytics tools.
+
+[View Project](https://github.com/gopisala/Python-Pandas-SQL-PowerBI-Projects)
+
+### 3. Complete Data Analytics Project
+End-to-end data analytics project.
+
+[View Project](https://github.com/gopisala/Complete-Data-Analytics-Project)
+
 
 ## 📊 GitHub Activity
 
