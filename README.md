@@ -60,18 +60,19 @@ Explore my Data Analytics projects and practical work:
 👉 [View My GitHub Repositories](https://github.com/gopisala?tab=repositories)
 
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gopisala&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
+## 📊 GitHub Activity
 
+I continuously work on improving my coding and data analytics skills.
+
+🔹 Explore my projects and repositories below.
+
+[View My Repositories](https://github.com/gopisala?tab=repositories)
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gopisala&theme=tokyo-night" width="100%"/>
-</p>
+Check out my latest projects, coding practice and contributions on GitHub!
+
 
 ## 🔗 Connect With Me
 
