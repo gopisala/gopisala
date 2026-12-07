@@ -59,6 +59,20 @@ Explore my Data Analytics projects and practical work:
 
 👉 [View My GitHub Repositories](https://github.com/gopisala?tab=repositories)
 
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gopisala&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopisala&layout=compact&theme=tokyonight" height="160"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gopisala&theme=tokyo-night" width="100%"/>
+</p>
+
 ## 🔗 Connect With Me
 
 - GitHub: https://github.com/gopisala
