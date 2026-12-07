@@ -63,9 +63,9 @@ Explore my Data Analytics projects and practical work:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gopisala&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopisala&layout=compact&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=gopisala&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
+
 
 ## 📈 Contribution Activity
 
